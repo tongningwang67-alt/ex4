@@ -20,17 +20,18 @@ $(document).ready(function(){
 //click event
 	$(".list").click(function(){
         $(this).addClass("ch_bg").siblings().removeClass("ch_bg");
-		var _index = $(this).index();
+		
+      var _index = $(this).index();
 		$(".content").stop(true, true).hide().eq(_index).fadeIn(600); 
 	});
 
 //swiper
 	var swiper = new Swiper('.mySwiper', {
-        speed:3000,
-		spaceBetween: 0,
+    speed:3000,
+		  spaceBetween: 0,
         centeredSlides: true,
         autoplay: {
-          delay: 4000,
+          delay: 5000,
           disableOnInteraction: false,
         },
         pagination: {
